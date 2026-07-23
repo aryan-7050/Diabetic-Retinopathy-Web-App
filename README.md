@@ -1,40 +1,100 @@
 # 👁️ Diabetic Retinopathy Detection
 
-## Overview
+> An AI-powered Diabetic Retinopathy Detection System developed using React, FastAPI, TensorFlow, and Grad-CAM that classifies retinal fundus images into five severity levels while providing explainable AI predictions.
 
-Diabetic Retinopathy (DR) is a leading cause of preventable blindness worldwide. Early detection through severity grading (Mild, Moderate, Severe, Proliferative) is critical for timely treatment. This project bridges the gap between deep learning research and clinical practice by providing an end-to-end web application that:
+---
 
-- **Classifies** retinal fundus images into 5 DR severity levels with high accuracy
-- **Explains** predictions using Grad-CAM heatmaps that highlight clinically relevant regions (microaneurysms, hemorrhages, exudates)
-- **Compares** multiple CNN architectures (ResNet50, EfficientNet, Custom CNN) in real-time
-- **Delivers** a polished, professional-grade user interface for healthcare professionals
+## 📌 Project Overview
 
-## Why This Project?
+Diabetic Retinopathy Detection is a full-stack medical AI web application developed to assist healthcare professionals in the early detection and severity grading of diabetic retinopathy.
 
-Most existing DR detection systems either:
-- **Stop at binary classification** (DR vs. No DR) — insufficient for clinical decision-making
-- **Lack interpretability** — high accuracy doesn't guarantee trust
-- **Provide poor user interfaces** — not designed for real clinical workflow
+The system allows users to upload retinal fundus images, predicts one of the five diabetic retinopathy severity levels, generates Grad-CAM heatmaps to explain the model's decision, and provides confidence scores through an intuitive clinical dashboard.
 
-This project addresses all three gaps.
+This project was developed as a Final Year B.Tech Research Project focusing on Explainable Artificial Intelligence (XAI) in Medical Image Analysis.
 
-## 🎯 Key Features
+---
 
-### For Clinicians
-- **Upload retinal fundus images** via drag-and-drop
-- **Instant severity grading** with confidence scores
-- **Side-by-side comparison** of original vs. Grad-CAM heatmap overlay
-- **Detailed probability breakdown** across all 5 classes
-- **Patient history tracking** for longitudinal monitoring
+## ✨ Key Features
 
-### For AI Researchers
-- **Model comparison** — select between ResNet50, EfficientNet, or Custom CNN
-- **Explainability** — Grad-CAM visualization for trust assessment
-- **Performance metrics** — real-time inference speed, confidence scores
-- **Extensible architecture** — easily add new models
+- 👁️ 5-Class DR Severity Grading
+- 🧠 Deep Learning Prediction
+- 🔥 Grad-CAM Explainability
+- 📊 Confidence Score Visualization
+- 📈 CNN Model Comparison
+- 📤 Retinal Image Upload
+- 📄 PDF Report Generation
+- 📂 Patient History Management
+- 👨‍⚕️ Clinical Dashboard
+- 📱 Responsive Design
+- ⚡ Fast AI Inference
 
-### For Developers
-- **Clean separation** between frontend (React) and backend (FastAPI)
-- **Type-safe** with TypeScript and Pydantic
-- **RESTful API** with auto-generated Swagger documentation
-- **Docker-ready** for easy deployment
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- Shadcn UI
+
+### Backend
+
+- FastAPI
+- Python
+- TensorFlow
+- OpenCV
+
+### Database
+
+- MongoDB
+
+### AI & Explainability
+
+- TensorFlow
+- Grad-CAM
+- NumPy
+- Pillow
+- Matplotlib
+
+---
+
+## 🎯 Project Objective
+
+The main objective of this project is to develop an intelligent and clinically interpretable diabetic retinopathy detection system that accurately grades disease severity from retinal fundus images while providing visual explanations through Grad-CAM to support healthcare professionals in diagnosis and treatment planning.
+
+---
+
+## 📷 Project Screenshots
+
+(Coming Soon)
+
+---
+
+## 🚀 Future Improvements
+
+- Vision Transformer (ViT) Integration
+- Cross-Dataset Validation
+- Multi-Disease Eye Screening
+- Mobile Application
+- Cloud Deployment
+- Electronic Health Record Integration
+- Doctor Collaboration Portal
+- AI-Based Clinical Recommendation System
+
+---
+
+## 👨‍💻 Team Members
+
+| Sr. No. | Name |
+|---------|------|
+| 1 | Aryan Patil |
+| 2 | Sanvi Juvekar |
+
+---
+
+## ⭐ If you like this project
+
+Please give this repository a Star ⭐
